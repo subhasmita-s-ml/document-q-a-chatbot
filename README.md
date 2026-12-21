@@ -3,7 +3,7 @@
 A chat app which answers questions about a PDF you upload, using only the content of that document, and shows the pages it used as sources.
 Built with Python, Streamlit and the Google Gemini API.
 
-[Live demo](add-link-after-deployment)
+[Live demo](https://which-page-says-bot.streamlit.app)
 
 ## Screenshot
 
