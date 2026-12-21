@@ -85,4 +85,4 @@ GEMINI_API_KEY = "your-key-here"
 
 - `app.py` – the Streamlit app
 - `requirements.txt` – libraries needed
-- `doc_qa.ipynb` – step-by-step notebook: reading, chunking, embeddings, search and answers
+- `doc_q&a.ipynb` – step-by-step notebook: reading, chunking, embeddings, search and answers
